@@ -1,7 +1,7 @@
 {
   "name": "ecommerce-skills",
   "displayName": "Ecommerce Skills",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Evidence-based skills for pricing, promotions, and conversion in online stores. Rules cite the peer-reviewed studies behind them by DOI, with uncited practitioner tips marked as such.",
   "author": {
     "name": "Checkout Page",
@@ -20,7 +20,7 @@
     "checkout",
     "product-pages"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://checkoutpage.com/contact",
   "privacyPolicyUrl": "https://checkoutpage.com/privacy-policy",
   "termsOfServiceUrl": "https://checkoutpage.com/terms-of-service",

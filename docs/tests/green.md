@@ -103,11 +103,11 @@ $14 rounded in one move (99-ending only for a promo), $5 and $12 add-ons, "60 ap
 
 # Codex cross-model review (2026-08-28 → 2026-09-03)
 
-Four rounds of `codex exec review` over the whole repo, each finding verified against the files before acting; fixes applied between rounds.
+Codex reviewed the full repository four times. We checked each finding against the files and applied fixes between rounds.
 
 - Round 1: 20 reported → 14 confirmed and fixed (licence, † marking regime, unverified 49% figure withdrawn, wrong journal, selective review solicitation, bona fide reference price, science-claim substantiation, tiers overclaim, RTL/handedness, red-price scrutiny condition, three wtp_calc.py fixes, sample-threshold consistency).
 - Round 2: 15 → 11 confirmed and fixed (missed † markers, AOV direct/adjacent split, compound attributions, invented facts in worked examples, "$0" vs "free" consistency, first-review reference wording, placebo citation, exact paper titles, underpowered-survey guard, test-log pinning).
-- Round 3: 23 → 19 confirmed and fixed (population/outcome transfers flagged, one-move † mark, referral disclosure, truthful seat inventory carve-out, digital-gloss representativeness, Duke & Amir metadata, warranty title, mkdir in install command).
+- Round 3: 23 → 19 confirmed and fixed (population/outcome transfers flagged, one-move † mark, referral disclosure, truthful seat inventory carve-out, digital-gloss representativeness, Duke & Amir metadata, warranty title, directory creation during setup).
 - Round 4: 19 → 19 confirmed and fixed (manifest overclaims, ladder validation in wtp_calc.py, rounded-vs-utilitarian boundary, gift-direction error in the AOV example, second referral template disclosure, recurring-plan notice, outcome-class labels in goal skills, variable-reward/auto-enroll combination, 3× membership figure marked uncited, mixed-color DOI, systematic year corrections against Crossref).
 
 Recurrent dropped items (judged not defects): wtp_calc.py dropping $0 answers (the published method does), trapezoid tail-step assumption, deliberate cross-skill duplication.

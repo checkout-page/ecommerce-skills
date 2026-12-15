@@ -4,7 +4,7 @@ Peer-reviewed findings behind the `price-research` procedure.
 
 ## The de-biased direct-question method
 
-**Rule.** Ask half the sample an open "most you would pay" question and the other half a randomized "would you buy at $X?" question. Shift each open answer by the difference between the two survey means. The corrected answers give an individual-level willingness-to-pay distribution accurate enough for most pricing decisions.
+**Rule.** Ask half the sample an open "most you would pay" question and the other half a randomized "would you buy at [price]?" question. Shift each open answer by the difference between the two survey means. The corrected answers give an individual-level willingness-to-pay distribution accurate enough for most pricing decisions.
 **Effect.** In the validation studies the corrected estimates tracked real purchase behavior far more closely than either question alone, at a fraction of the cost of incentive-compatible methods.
 **Why.** Open answers carry hypothetical bias (people overstate). Closed answers are unbiased on average but each respondent gives only one bit, and the price shown acts as a quality cue. The open survey supplies the shape of the distribution; the closed survey pins its level.
 **Source.** Hofstetter, R., Miller, K. M., Krohmer, H., & Zhang, Z. J. (2021). A de-biased direct question approach to measuring consumers' willingness to pay. *International Journal of Research in Marketing*. https://doi.org/10.1016/j.ijresmar.2020.04.006

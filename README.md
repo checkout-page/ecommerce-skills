@@ -59,43 +59,9 @@ Start here if you have a number you want to move. Each skill returns a ranked li
 | [subscription-pricing](skills/subscription-pricing/) | Structure plans, tiers, upgrade paths, and member perks |
 | [event-pricing](skills/event-pricing/) | Price and promote tickets, classes, workshops, and bookings |
 
-## Installation
-
-### Option 1: CLI Install (Recommended)
-
-Use [npx skills](https://github.com/vercel-labs/skills) to install the skills:
-
-```bash
-# Install all skills
-npx skills add checkout-page/ecommerce-skills
-
-# Install specific skills
-npx skills add checkout-page/ecommerce-skills --skill pricing discounts
-
-# List available skills
-npx skills add checkout-page/ecommerce-skills --list
-```
-
-### Option 2: Claude Code Plugin
-
-```
-/plugin marketplace add checkout-page/ecommerce-skills
-/plugin install ecommerce-skills@ecommerce-skills
-```
-
-Skills show up as `/ecommerce-skills:pricing`, `/ecommerce-skills:discounts`, and so on.
-
-### Option 3: Clone and Copy
-
-Clone the repo and copy or symlink the skill folders you want into `.claude/skills/` (per project) or `~/.claude/skills/` (per user).
-
-```bash
-mkdir -p ~/.claude/skills && ln -s "$(pwd)/skills/"* ~/.claude/skills/
-```
-
 ## Usage
 
-Once installed, ask your agent for help:
+Choose a skill from the table above or describe what you want to improve. Here are three examples.
 
 ```
 "Should this price end in .99 or .00?"
