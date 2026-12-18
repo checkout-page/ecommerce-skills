@@ -1,7 +1,7 @@
 {
   "name": "ecommerce-skills",
   "displayName": "Ecommerce Skills",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Evidence-based skills for pricing, promotions, and conversion in online stores. Rules cite the peer-reviewed studies behind them by DOI, with uncited practitioner tips marked as such.",
   "author": {
     "name": "Checkout Page",
